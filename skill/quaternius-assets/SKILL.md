@@ -27,3 +27,8 @@ downloads. After downloading from the official page, use
 `describe_quaternius_asset` with the local file to obtain an `asset_descriptor`
 for a host-specific DCC import skill.
 
+
+Verify the supplied page, pack license, and local file provenance before using
+the descriptor. The tools do not establish that a URL is official or that the
+file came from the page, and they attach CC0 metadata even when no license
+marker was detected.

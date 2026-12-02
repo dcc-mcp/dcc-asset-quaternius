@@ -25,7 +25,7 @@ tools:
       type: object
 
   - name: inspect_quaternius_asset
-    description: Inspect a Quaternius pack page, license, formats, and official download URL.
+    description: Inspect a pack page, license marker, formats, and download URL; verify source and license independently.
     source_file: scripts/inspect_quaternius_asset.py
     execution: sync
     affinity: any
@@ -46,7 +46,7 @@ tools:
       type: object
 
   - name: describe_quaternius_asset
-    description: Describe an officially downloaded Quaternius pack as a validated AssetDescriptor.
+    description: Describe a local pack file; verify its source and license independently before use.
     source_file: scripts/describe_quaternius_asset.py
     execution: sync
     affinity: any
